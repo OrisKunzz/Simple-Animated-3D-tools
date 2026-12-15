@@ -1,8 +1,22 @@
 {
   "pack": {
-    "pack_format": 88,
-    "min_format": 46,
-    "max_format": 88,
-    "description": "Custom 3D Animated Diamond Tools with Glint Effect By Orisu"
+    "description": [
+      {
+        "text": "Simple 3D Animated Tool",
+        "color": "#00c8ff",
+        "bold": true
+      },
+      {
+        "text": "\nMade by HonamiOrisu",
+        "color": "#a06a48"
+      }
+    ],
+    "pack_format": 34,
+    "supported_formats": {
+      "min_inclusive": 34,
+      "max_inclusive": 999
+    },
+    "min_format": 34,
+    "max_format": 999
   }
 }
